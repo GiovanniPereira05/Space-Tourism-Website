@@ -1,0 +1,58 @@
+@charset "utf-8";
+
+:root{
+    --font1: "Bellefair", serif;
+    --font1color: rgba(167,168,189,1);
+}
+
+body{
+    background-image: url(../assets/destination/background-destination-desktop.jpg);
+}
+
+body, h1{
+    color: white;
+}
+
+p{
+    font-family: var(--font1);
+    color: var(--font1color);
+}
+
+#h1-number{
+    color: gray;
+}
+
+li{
+    display: inline;
+    list-style: none;
+    margin-right: 20px;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+}
+
+#main-text{
+    max-width: 500px;
+    
+}
+
+#main-text ul{
+    padding: 0;
+}
+
+h2{
+    font-size: 7rem;
+    font-family: var(--font1);
+    text-transform: uppercase;
+}
+
+#container-footer{
+    display: flex;
+}
+
+#div-avg-distance, #div-travel-time{
+    margin: 10px;
+}

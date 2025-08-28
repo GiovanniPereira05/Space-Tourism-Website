@@ -1,0 +1,48 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding: 25px;
+    background: linear-gradient(to right, rgba(19,21,34,255), rgba(85,99,125,255), rgba(25,39,68,255));
+
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+
+nav ul li{
+    margin-right: 70px;
+}
+
+nav img{
+    margin: auto 0px auto 20px;
+}
+
+
+nav ul li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 25px;
+    text-decoration-thickness: 3px;
+}
+
+.li-number{
+    font-weight: bold;
+}
+
+#li-home{
+    margin-left: 200px;
+}
+
+#li-technology{
+    margin-right: 200px;
+}
