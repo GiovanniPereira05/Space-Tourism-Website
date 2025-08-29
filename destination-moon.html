@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/destination.css">
+  <link rel="stylesheet" href="css/destinations.css">
   
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
   
@@ -27,18 +27,18 @@
 
 <main>
   <div id="main-img">
-  <img src="assets/destination/image-moon.png" alt="">
+  <img id="destinations-img" src="assets/destination/image-moon.png" alt="">
   </div>
   <div id="main-text">
  <ul>
-  <li>Moon</li>
-  <li>Mars</li>
-  <li>Europa</li>
-  <li>Titan</li>
+  <li class="destination-picker">Moon</li>
+  <li class="destination-picker">Mars</li>
+  <li class="destination-picker">Europa</li>
+  <li class="destination-picker">Titan</li>
   </ul>
-  <h2>Moon</h2>
+  <h2 id="destinations-name">Moon</h2>
 
-  <p>See our planet as you’ve never seen it before. A perfect relaxing trip away to help 
+  <p id="destinations-description">See our planet as you’ve never seen it before. A perfect relaxing trip away to help 
   regain perspective and come back refreshed. While you’re there, take in some history 
   by visiting the Luna 2 and Apollo 11 landing sites.</p>
 
@@ -46,14 +46,15 @@
 <div id="container-footer">
   <div id="div-avg-distance">
   Avg. distance
-  384,400 km
+  <span id="destinations-distance">384,400 km</span>
   </div>
   <div id="div-travel-time">
   Est. travel time
-  3 days
+  <span id="destinations-travel">3 days</span>
   </div>
   </div>
   </div>
   </main>
+  <script src="js/script.js"></script>
 </body>
 </html>
