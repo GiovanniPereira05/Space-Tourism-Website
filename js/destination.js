@@ -13,11 +13,15 @@ fetch("data.json")
         document.getElementById("destinations-travel").textContent = destinations.travel
     }
 
-    //Study more about for each later
-    const lista = document.querySelectorAll(".destination-picker");
-    lista.forEach((li, index) => {
+    const list = document.querySelectorAll(".destination-picker");
+
+    list.forEach((li, index) => {
       li.addEventListener("click", () => {
         changeDestinations(destinations[index]);
+
+        list.forEach(item => item.classList.remove("active"));        
+        li.classList.add("active");
+
       });
     });
   });

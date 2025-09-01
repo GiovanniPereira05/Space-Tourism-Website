@@ -1,0 +1,8 @@
+:root{
+    --fontcolor1: rgb(11,13,23);
+    --fontcolor2: rgb(208,214,249);
+    --fontcolor3: rgb(255,255,255);
+
+    --typography1:  144px "Bellefair", serif;
+    --typography9:  18px "Barlow Regular"
+}

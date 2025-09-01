@@ -1,21 +1,17 @@
 @charset "utf-8";
 
-:root{
-    --font1: "Bellefair", serif;
-    --font1color: rgba(167,168,189,1);
-}
-
 body{
     background-image: url(../assets/destination/background-destination-desktop.jpg);
+    background-size: cover;
 }
 
 body, h1{
-    color: white;
+    color: var(--fontcolor3);
 }
 
+
 p{
-    font-family: var(--font1);
-    color: var(--font1color);
+    color: var(--fontcolor2);
 }
 
 #h1-number{
@@ -28,6 +24,19 @@ li{
     margin-right: 20px;
 }
 
+.destination-picker{
+    cursor: pointer;
+    text-transform: uppercase;
+    color: var(--fontcolor2);
+}
+
+.active{
+    text-decoration: underline;
+    text-underline-offset: 15px;
+    text-decoration-thickness: 3px;
+    color: var(--fontcolor3);
+}
+
 main{
     display: flex;
     justify-content: space-around;
@@ -36,7 +45,10 @@ main{
 
 #main-text{
     max-width: 500px;
-    
+}
+
+#destinations-name{
+    font: var(--typography1);
 }
 
 #main-text ul{
@@ -56,3 +68,4 @@ h2{
 #div-avg-distance, #div-travel-time{
     margin: 10px;
 }
+
